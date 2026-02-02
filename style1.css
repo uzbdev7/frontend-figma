@@ -1,0 +1,29 @@
+*{
+    margin: 0 auto;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.circle{
+    margin-top: 300px;
+    border-top: 2px solid rgb(0, 255, 204);
+    border-left: 2px solid grey;
+    border-bottom: 2px solid grey;
+    border-right: 2px solid grey;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    animation: spin;
+    animation-duration: 1s;
+    animation-timing-function: ease;
+    animation-iteration-count: infinite;
+}
+
+@keyframes spin{
+    from{
+        rotate: 0deg;
+    }
+    to{
+        rotate: 360deg;
+    }
+}
